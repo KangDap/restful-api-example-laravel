@@ -1,4 +1,4 @@
-### RESTful API Exampe with Laravel 12
+### RESTful API Example with Laravel 12
 
 #### List Endpoint
 **Base URL:** http://127.0.0.1:8000
